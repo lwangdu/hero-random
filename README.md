@@ -6,7 +6,7 @@ The block selects one random image from the gallery and overlays editable headin
 
 ## Status
 
-- Current version: `1.2.7`
+- Current version: `1.2.8`
 - Distribution: GitHub
 - Dependency: Advanced Custom Fields Pro
 - PHP linting: passed on `hero-random.php` and `inc/hero-random-block.php`
@@ -36,6 +36,10 @@ The block selects one random image from the gallery and overlays editable headin
 7. Choose hero images that keep strong text contrast, especially for the desktop hero layout.
 
 ## Development
+
+The hero skips restricted attachments and images attached to missing, nonpublic, or password-protected posts. Unattached public images are supported. This check controls hero output only. Protect direct media URLs separately when files are confidential.
+
+GitHub Actions runs PHP lint and WordPress Coding Standards on pull requests, pushes to main, and weekly. Before releasing, review the latest run and check WordPress and ACF Pro updates on a backed-up staging site.
 
 - Main plugin file: `hero-random.php`
 - Render template: `inc/hero-random-block.php`
@@ -76,6 +80,12 @@ Add screenshots to `docs/screenshots/` using these filenames:
 - The block depends on ACF block registration and ACF gallery field data.
 
 ## Changelog
+
+### 1.2.8
+
+- Reduced hero title sizing and refined desktop text-area width
+- Kept the mobile 60/40 split for short text and allowed longer content to expand
+- Skipped invalid gallery entries and respected editor-selected heading sizes
 
 ### 1.2.7
 

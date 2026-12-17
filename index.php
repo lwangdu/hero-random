@@ -1,5 +1,10 @@
 <?php
-// Exit if accessed directly.
+/**
+ * Prevent directory listing.
+ *
+ * @package HeroRandom
+ */
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }

@@ -4,7 +4,7 @@ Tags: block, gutenberg, hero, image, acf
 Requires at least: 6.3
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.2.7
+Stable tag: 1.2.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,12 @@ No. This plugin does not track users, store personal data, or send data to exter
 2. The hero block rendered on the front end.
 
 == Changelog ==
+
+= 1.2.8 =
+
+* Reduced hero title sizing and refined desktop text-area width.
+* Kept the mobile 60/40 split for short text and allowed longer content to expand.
+* Skipped invalid gallery entries and respected editor-selected heading sizes.
 
 = 1.2.7 =
 
